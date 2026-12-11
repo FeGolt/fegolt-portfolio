@@ -1,0 +1,237 @@
+.pagina-certificados {
+  padding-top: clamp(48px, 7vw, 84px);
+  padding-bottom: clamp(64px, 9vw, 112px);
+}
+
+.certificados__apresentacao {
+  max-width: 760px;
+  padding-bottom: clamp(48px, 7vw, 80px);
+}
+
+.certificados__identificador {
+  margin: 0 0 17px;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.certificados__apresentacao h1,
+.certificados__cabecalho-secao h2 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.certificados__apresentacao h1 {
+  font-size: clamp(44px, 6vw, 68px);
+}
+
+.certificados__apresentacao h1 span,
+.certificados__cabecalho-secao h2 span {
+  color: var(--cor-destaque);
+}
+
+.certificados__descricao {
+  max-width: 610px;
+  margin: 22px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.certificados__contador {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 28px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+}
+
+.certificados__contador span {
+  color: var(--cor-destaque);
+  font-family: var(--fonte-titulos);
+  font-size: 27px;
+  letter-spacing: -0.04em;
+}
+
+.certificados__secao {
+  padding-top: clamp(36px, 5vw, 56px);
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.certificados__cabecalho-secao .certificados__identificador {
+  margin-bottom: 14px;
+}
+
+.certificados__cabecalho-secao h2 {
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.lista-certificados {
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.certificado {
+  display: grid;
+  grid-template-columns: 42px 30px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 142px;
+  padding-block: 26px;
+  border-bottom: 1px solid var(--cor-divisoria);
+}
+
+.certificado__numero {
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+}
+
+.certificado__icone {
+  color: var(--cor-destaque);
+}
+
+.certificado__informacoes h3 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.certificado__instituicao {
+  margin: 6px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+}
+
+.certificado__detalhes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 9px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--cor-texto-secundario);
+  font-size: 11px;
+}
+
+.certificado__detalhes li + li::before {
+  content: '·';
+  margin-right: 9px;
+  color: var(--cor-destaque);
+}
+
+.certificado__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  color: var(--cor-texto);
+  font-size: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.certificado__link svg {
+  flex: 0 0 auto;
+  color: var(--cor-destaque);
+  transition: transform 160ms ease;
+}
+
+.certificado__link:hover {
+  color: var(--cor-destaque);
+}
+
+.certificado__link:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.certificados__assinatura {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: clamp(64px, 9vw, 104px);
+  text-align: center;
+}
+
+.certificados__mascote {
+  display: block;
+  width: 104px;
+  height: auto;
+  animation: mascote-aprende 4s ease-in-out infinite;
+}
+
+.certificados__frase {
+  margin: 14px 0 0;
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+}
+
+.certificados__apoio {
+  margin: 5px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 12px;
+}
+
+@keyframes mascote-aprende {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 700px) {
+  .certificados__apresentacao h1 {
+    font-size: clamp(40px, 10vw, 54px);
+  }
+
+  .certificado {
+    grid-template-columns: 30px 26px minmax(0, 1fr);
+    gap: 12px;
+    padding-block: 24px;
+  }
+
+  .certificado__link {
+    grid-column: 3;
+    justify-content: flex-start;
+    margin-top: 2px;
+  }
+}
+
+@media (max-width: 420px) {
+  .certificado {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 10px 14px;
+  }
+
+  .certificado__icone {
+    display: none;
+  }
+
+  .certificado__link {
+    grid-column: 2;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certificados__mascote,
+  .certificado__link svg {
+    animation: none;
+    transition: none;
+  }
+}

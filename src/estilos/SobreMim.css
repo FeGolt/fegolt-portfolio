@@ -1,0 +1,385 @@
+.sobre-mim {
+  padding-top: clamp(48px, 7vw, 84px);
+  padding-bottom: clamp(64px, 9vw, 112px);
+}
+
+.sobre-apresentacao {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(220px, 2fr);
+  align-items: center;
+  gap: clamp(40px, 8vw, 112px);
+  padding-bottom: clamp(56px, 8vw, 96px);
+}
+
+.sobre-identificador {
+  margin: 0 0 18px;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.sobre-titulo {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(38px, 5vw, 60px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.sobre-titulo > span,
+.contato__introducao h2 > span {
+  color: var(--cor-destaque);
+}
+
+.sobre-biografia {
+  max-width: 680px;
+  margin-top: 30px;
+  color: var(--cor-texto-secundario);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.sobre-biografia p {
+  margin: 0 0 16px;
+}
+
+.sobre-biografia p:last-child {
+  margin-bottom: 0;
+}
+
+.sobre-apresentacao__mascote {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+.sobre-dinossauro {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  animation: dinossauro-flutua 4s ease-in-out infinite;
+}
+
+.sobre-mascote__chao {
+  width: min(90%, 280px);
+  height: 1px;
+  margin-top: 4px;
+  background: var(--cor-divisoria);
+}
+
+.sobre-apresentacao__mascote p {
+  margin: 14px 0 0;
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+}
+
+.trajetoria {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding-block: 28px;
+  border-top: 1px solid var(--cor-divisoria);
+  border-bottom: 1px solid var(--cor-divisoria);
+}
+
+.trajetoria__item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 72px;
+  padding-inline: clamp(12px, 3vw, 36px);
+}
+
+.trajetoria__item:first-child {
+  padding-left: 0;
+}
+
+.trajetoria__item + .trajetoria__item {
+  border-left: 1px solid var(--cor-divisoria);
+}
+
+.trajetoria__numero {
+  color: var(--cor-destaque);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(38px, 4vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.trajetoria__item p {
+  max-width: 145px;
+  margin: 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.sobre-formacao,
+.sobre-objetivos {
+  padding-top: clamp(64px, 9vw, 104px);
+}
+
+.sobre-secao__cabecalho .sobre-identificador {
+  margin-bottom: 16px;
+}
+
+.formacao {
+  display: grid;
+  grid-template-columns: 52px minmax(190px, 1fr) 2fr;
+  align-items: start;
+  gap: 24px;
+  margin-top: 36px;
+  padding-top: 26px;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.formacao__icone {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  color: var(--cor-destaque);
+  border: 1px solid var(--cor-divisoria);
+}
+
+.formacao__principal h3 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.formacao__principal p {
+  margin: 7px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+}
+
+.formacao__principal p span {
+  padding-inline: 4px;
+  color: var(--cor-destaque);
+}
+
+.formacao__detalhes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 32px;
+  margin: 0;
+}
+
+.formacao__detalhes dt {
+  margin-bottom: 5px;
+  color: var(--cor-texto-secundario);
+  font-size: 12px;
+}
+
+.formacao__detalhes dd {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--cor-texto);
+  font-size: 14px;
+}
+
+.formacao__detalhes dd svg {
+  color: var(--cor-destaque);
+}
+
+.sobre-objetivos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+  gap: 28px clamp(36px, 8vw, 100px);
+}
+
+.objetivos__texto {
+  max-width: 520px;
+  margin: 0;
+  color: var(--cor-texto-secundario);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.interesses {
+  grid-column: 2;
+  padding-top: 25px;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.interesses h3 {
+  margin: 0 0 16px;
+  color: var(--cor-texto);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.interesses ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.interesses li {
+  padding: 7px 10px;
+  border: 1px solid var(--cor-divisoria);
+  color: var(--cor-texto-secundario);
+  font-size: 12px;
+}
+
+.sobre-contato {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr);
+  align-items: start;
+  gap: clamp(32px, 7vw, 88px);
+  margin-top: clamp(72px, 10vw, 120px);
+  padding-top: 38px;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.contato__introducao h2 {
+  max-width: 500px;
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
+.contato__introducao p {
+  max-width: 420px;
+  margin: 14px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.contato__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contato__lista li {
+  border-bottom: 1px solid var(--cor-divisoria);
+}
+
+.contato__lista li:first-child {
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.contato__lista a {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+  text-decoration: none;
+}
+
+.contato__lista a > span:first-child {
+  color: var(--cor-texto-secundario);
+  font-size: 12px;
+}
+
+.contato__endereco {
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.contato__lista svg {
+  color: var(--cor-destaque);
+}
+
+.contato__lista a:hover .contato__endereco {
+  color: var(--cor-destaque);
+}
+
+@media (max-width: 760px) {
+  .sobre-apresentacao {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .sobre-apresentacao__mascote {
+    padding-top: 0;
+  }
+
+  .sobre-dinossauro {
+    width: min(70%, 210px);
+  }
+
+  .trajetoria {
+    grid-template-columns: 1fr;
+    padding-block: 8px;
+  }
+
+  .trajetoria__item,
+  .trajetoria__item:first-child {
+    min-height: 80px;
+    padding-inline: 0;
+  }
+
+  .trajetoria__item + .trajetoria__item {
+    border-top: 1px solid var(--cor-divisoria);
+    border-left: 0;
+  }
+
+  .formacao {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .formacao__detalhes {
+    grid-column: 1 / -1;
+    padding-top: 8px;
+  }
+
+  .sobre-objetivos,
+  .sobre-contato {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .objetivos__texto,
+  .interesses {
+    grid-column: 1;
+  }
+
+  .sobre-contato {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sobre-titulo {
+    font-size: clamp(36px, 10vw, 46px);
+  }
+
+  .formacao__detalhes {
+    gap: 18px 14px;
+  }
+
+  .formacao__detalhes dd {
+    font-size: 13px;
+  }
+
+  .contato__lista a {
+    grid-template-columns: 58px minmax(0, 1fr) 18px;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sobre-dinossauro {
+    animation: none;
+  }
+}

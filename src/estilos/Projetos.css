@@ -1,0 +1,206 @@
+.pagina-projetos {
+  padding-top: clamp(48px, 7vw, 84px);
+  padding-bottom: clamp(72px, 10vw, 120px);
+}
+
+.projetos__apresentacao {
+  max-width: 760px;
+  padding-bottom: clamp(48px, 7vw, 80px);
+}
+
+.projetos__identificador,
+.cartao-projeto__numero {
+  margin: 0 0 17px;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.projetos__apresentacao h1 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.projetos__apresentacao h1 span {
+  color: var(--cor-destaque);
+}
+
+.projetos__apresentacao > p:last-child {
+  max-width: 590px;
+  margin: 22px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.projetos__lista {
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.cartao-projeto {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(36px, 7vw, 92px);
+  padding-block: clamp(40px, 6vw, 72px);
+  border-bottom: 1px solid var(--cor-divisoria);
+}
+
+.cartao-projeto:nth-child(even) .cartao-projeto__imagem-link {
+  order: 2;
+}
+
+.cartao-projeto__imagem-link {
+  display: flex;
+  min-width: 0;
+  min-height: 250px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--cor-superficie);
+}
+
+.cartao-projeto__imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 220ms ease;
+}
+
+.cartao-projeto__imagem--logo {
+  width: min(72%, 360px);
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.cartao-projeto__imagem-link--logo {
+  background: #fff;
+}
+
+.cartao-projeto__imagem-link:hover .cartao-projeto__imagem {
+  transform: scale(1.025);
+}
+
+.cartao-projeto__conteudo {
+  min-width: 0;
+}
+
+.cartao-projeto__numero {
+  margin-bottom: 18px;
+}
+
+.cartao-projeto__evento {
+  margin: 0 0 10px;
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-detalhes);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.cartao-projeto__conteudo h2 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+}
+
+.cartao-projeto__funcao {
+  margin: 8px 0 0;
+  color: var(--cor-destaque);
+  font-size: 13px;
+}
+
+.cartao-projeto__resumo {
+  max-width: 500px;
+  margin: 20px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.cartao-projeto__categorias,
+.detalhe-projeto__categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cartao-projeto__categorias li,
+.detalhe-projeto__categorias li {
+  color: var(--cor-texto-secundario);
+  font-size: 11px;
+}
+
+.cartao-projeto__categorias li + li::before,
+.detalhe-projeto__categorias li + li::before {
+  content: '·';
+  margin-right: 8px;
+  color: var(--cor-destaque);
+}
+
+.cartao-projeto__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 26px;
+  color: var(--cor-texto);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.cartao-projeto__link svg {
+  color: var(--cor-destaque);
+  transition: transform 160ms ease;
+}
+
+.cartao-projeto__link:hover {
+  color: var(--cor-destaque);
+}
+
+.cartao-projeto__link:hover svg {
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 760px) {
+  .projetos__apresentacao h1 {
+    font-size: clamp(40px, 10vw, 54px);
+  }
+
+  .cartao-projeto {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .cartao-projeto:nth-child(even) .cartao-projeto__imagem-link {
+    order: 0;
+  }
+
+  .cartao-projeto__imagem-link {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .cartao-projeto__imagem--logo {
+    width: 75%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cartao-projeto__imagem,
+  .cartao-projeto__link svg {
+    transition: none;
+  }
+}

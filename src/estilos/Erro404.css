@@ -1,0 +1,228 @@
+.pagina-erro404 {
+  display: grid;
+  min-height: clamp(530px, calc(100svh - 164px), 760px);
+  place-items: center;
+  padding-block: clamp(28px, 5vh, 56px);
+  text-align: center;
+}
+
+.erro404__conteudo {
+  width: min(100%, 680px);
+  margin-inline: auto;
+}
+
+.erro404__cenario {
+  position: relative;
+  width: min(100%, 560px);
+  height: clamp(230px, 42vw, 310px);
+  margin-inline: auto;
+  overflow: hidden;
+}
+
+.erro404__numero {
+  position: absolute;
+  z-index: 0;
+  inset: 2% 0 auto;
+  color: #191919;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(150px, 32vw, 250px);
+  font-weight: 700;
+  letter-spacing: -0.09em;
+  line-height: 1;
+  user-select: none;
+}
+
+.erro404__lua {
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #292929;
+}
+
+.erro404__lua::after {
+  position: absolute;
+  top: -4px;
+  left: 7px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--cor-fundo);
+  content: '';
+}
+
+.erro404__dinossauro {
+  position: absolute;
+  z-index: 2;
+  bottom: 5%;
+  left: 50%;
+  display: block;
+  width: min(54%, 286px);
+  height: auto;
+  transform: translateX(-50%);
+  animation: erro404-dinossauro 3.8s ease-in-out infinite;
+}
+
+.erro404__interrogacao {
+  position: absolute;
+  z-index: 3;
+  top: 12%;
+  left: 63%;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-titulos);
+  font-size: clamp(30px, 5vw, 42px);
+  font-weight: 600;
+  line-height: 1;
+  animation: erro404-interrogacao 2.8s ease-in-out infinite;
+}
+
+.erro404__chao {
+  position: absolute;
+  right: 4%;
+  bottom: 15%;
+  left: 4%;
+  height: 0;
+  border-top: 1px dashed var(--cor-divisoria);
+}
+
+.erro404__pedra {
+  position: absolute;
+  z-index: 1;
+  bottom: 17%;
+  display: block;
+  background: #454545;
+  shape-rendering: crispEdges;
+}
+
+.erro404__pedra--um {
+  left: 19%;
+  width: 17px;
+  height: 7px;
+  clip-path: polygon(0 42%, 24% 42%, 24% 0, 76% 0, 76% 42%, 100% 42%, 100% 100%, 0 100%);
+}
+
+.erro404__pedra--dois {
+  right: 19%;
+  width: 22px;
+  height: 9px;
+  clip-path: polygon(0 40%, 28% 40%, 28% 0, 72% 0, 72% 40%, 100% 40%, 100% 100%, 0 100%);
+}
+
+.erro404__pedra--tres {
+  right: 12%;
+  bottom: 18%;
+  width: 8px;
+  height: 5px;
+  background: #333;
+  clip-path: polygon(0 40%, 30% 40%, 30% 0, 70% 0, 70% 40%, 100% 40%, 100% 100%, 0 100%);
+}
+
+.erro404__codigo {
+  margin: 8px 0 16px;
+  color: var(--cor-texto-secundario);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+  letter-spacing: 0.055em;
+}
+
+.erro404__conteudo h1 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.erro404__conteudo h1 span {
+  color: var(--cor-destaque);
+}
+
+.erro404__descricao {
+  max-width: 510px;
+  margin: 16px auto 0;
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.erro404__botao {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 0 17px;
+  border: 1px solid var(--cor-divisoria);
+  color: var(--cor-texto);
+  font-size: 13px;
+  text-decoration: none;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.erro404__botao svg {
+  color: var(--cor-destaque);
+}
+
+.erro404__botao:hover {
+  border-color: var(--cor-destaque);
+  color: var(--cor-destaque);
+}
+
+@keyframes erro404-dinossauro {
+  0%,
+  100% {
+    translate: -50% 0;
+  }
+
+  50% {
+    translate: -50% -4px;
+  }
+}
+
+@keyframes erro404-interrogacao {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: translateY(3px);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 600px) {
+  .pagina-erro404 {
+    min-height: clamp(500px, calc(100svh - 150px), 700px);
+    padding-block: 24px 36px;
+  }
+
+  .erro404__cenario {
+    height: clamp(210px, 63vw, 270px);
+  }
+
+  .erro404__dinossauro {
+    width: min(64%, 250px);
+  }
+
+  .erro404__interrogacao {
+    left: 65%;
+  }
+
+  .erro404__codigo {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .erro404__dinossauro,
+  .erro404__interrogacao {
+    animation: none;
+  }
+}

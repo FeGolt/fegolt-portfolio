@@ -1,0 +1,264 @@
+.habilidades {
+  padding-top: clamp(48px, 7vw, 84px);
+  padding-bottom: clamp(72px, 10vw, 120px);
+}
+
+.habilidades__apresentacao {
+  max-width: 760px;
+  padding-bottom: clamp(56px, 8vw, 96px);
+}
+
+.habilidades__identificador {
+  margin: 0 0 17px;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.habilidades__apresentacao h1,
+.habilidades__cabecalho-secao h2 {
+  margin: 0;
+  font-family: var(--fonte-titulos);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.habilidades__apresentacao h1 {
+  font-size: clamp(42px, 6vw, 68px);
+}
+
+.habilidades__apresentacao h1 span,
+.habilidades__cabecalho-secao h2 span {
+  color: var(--cor-destaque);
+}
+
+.habilidades__introducao {
+  max-width: 590px;
+  margin: 22px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.habilidades__secao {
+  padding-block: clamp(38px, 5vw, 58px) clamp(48px, 6vw, 72px);
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.habilidades__cabecalho-secao h2 {
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.tecnologias-habilidades {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tecnologia-habilidade {
+  min-height: 220px;
+  padding: 24px 20px;
+  border: 1px solid var(--cor-divisoria);
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.tecnologia-habilidade:hover {
+  border-color: color-mix(in srgb, var(--cor-tecnologia) 55%, var(--cor-divisoria));
+  background-color: color-mix(in srgb, var(--cor-tecnologia) 5%, transparent);
+}
+
+.tecnologia-habilidade img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.tecnologia-habilidade h3,
+.ferramenta-habilidade h3,
+.soft-skills__lista h3 {
+  margin: 22px 0 0;
+  font-family: var(--fonte-titulos);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.tecnologia-habilidade p,
+.ferramenta-habilidade p,
+.soft-skills__lista p {
+  margin: 8px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ferramentas-habilidades {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ferramenta-habilidade {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-height: 100px;
+  padding-top: 20px;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.ferramenta-habilidade > svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--cor-ferramenta);
+}
+
+.ferramenta-habilidade h3 {
+  margin-top: 0;
+  font-size: 17px;
+}
+
+.habilidades__nota-icones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 11px;
+}
+
+.habilidades__nota-icones svg {
+  flex: 0 0 auto;
+  color: var(--cor-destaque);
+}
+
+.exploracao {
+  background-color: color-mix(in srgb, var(--cor-superficie) 24%, transparent);
+}
+
+.exploracao__descricao {
+  margin: 12px 0 0;
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+}
+
+.exploracao__aviso {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 28px 0 0;
+  color: var(--cor-destaque);
+  font-family: var(--fonte-detalhes);
+  font-size: 11px;
+}
+
+.exploracao__lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 28px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exploracao__lista li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  border-top: 1px solid var(--cor-divisoria);
+  color: var(--cor-texto);
+  font-size: 13px;
+}
+
+.exploracao__lista svg {
+  flex: 0 0 auto;
+  color: var(--cor-texto-secundario);
+}
+
+.soft-skills__lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 56px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.soft-skills__lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  min-height: 105px;
+  padding-block: 20px;
+  border-top: 1px solid var(--cor-divisoria);
+}
+
+.soft-skills__lista li > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--cor-destaque);
+}
+
+.soft-skills__lista h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .tecnologias-habilidades {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tecnologia-habilidade {
+    min-height: 195px;
+  }
+
+  .exploracao__lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .habilidades__apresentacao h1 {
+    font-size: clamp(38px, 10vw, 52px);
+  }
+
+  .tecnologias-habilidades,
+  .ferramentas-habilidades,
+  .exploracao__lista,
+  .soft-skills__lista {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tecnologia-habilidade {
+    min-height: 180px;
+  }
+
+  .ferramentas-habilidades {
+    gap: 18px;
+  }
+
+  .ferramenta-habilidade {
+    min-height: 84px;
+  }
+
+  .soft-skills__lista {
+    column-gap: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tecnologia-habilidade {
+    transition: none;
+  }
+}
