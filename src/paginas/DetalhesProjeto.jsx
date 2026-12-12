@@ -41,16 +41,14 @@ function DetalhesProjeto() {
       <div className="detalhe-projeto__conteudo">
         <section className="detalhe-projeto__secao" aria-labelledby="titulo-contexto">
           <div className="detalhe-projeto__cabecalho-secao">
-            <p className="detalhe-projeto__identificador">CONTEXTO</p>
-            <h2 id="titulo-contexto">O desafio</h2>
+            <h2 id="titulo-contexto">O desafio<span>.</span></h2>
           </div>
           <p>{projeto.contexto}</p>
         </section>
 
         <section className="detalhe-projeto__secao" aria-labelledby="titulo-solucao">
           <div className="detalhe-projeto__cabecalho-secao">
-            <p className="detalhe-projeto__identificador">PROPOSTA</p>
-            <h2 id="titulo-solucao">Solução proposta</h2>
+            <h2 id="titulo-solucao">Solução proposta<span>.</span></h2>
           </div>
           <div>
             <p>{projeto.solucao}</p>
@@ -64,16 +62,14 @@ function DetalhesProjeto() {
 
         <section className="detalhe-projeto__secao" aria-labelledby="titulo-contribuicao">
           <div className="detalhe-projeto__cabecalho-secao">
-            <p className="detalhe-projeto__identificador">MINHA PARTICIPAÇÃO</p>
-            <h2 id="titulo-contribuicao">Minha contribuição</h2>
+            <h2 id="titulo-contribuicao">Minha contribuição<span>.</span></h2>
           </div>
           <p>{projeto.contribuicao}</p>
         </section>
 
         <section className="detalhe-projeto__secao" aria-labelledby="titulo-caracteristicas">
           <div className="detalhe-projeto__cabecalho-secao">
-            <p className="detalhe-projeto__identificador">EM DESTAQUE</p>
-            <h2 id="titulo-caracteristicas">Características</h2>
+            <h2 id="titulo-caracteristicas">Características do projeto<span>.</span></h2>
           </div>
           <ul className="detalhe-projeto__lista">
             {projeto.caracteristicas.map((item) => <li key={item}>{item}</li>)}

@@ -111,9 +111,8 @@
   letter-spacing: -0.04em;
 }
 
-.detalhe-projeto__cabecalho-secao .detalhe-projeto__identificador {
-  margin-bottom: 11px;
-  font-size: 10px;
+.detalhe-projeto__cabecalho-secao h2 span {
+  color: var(--cor-destaque);
 }
 
 .detalhe-projeto__secao > p,

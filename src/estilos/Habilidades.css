@@ -141,10 +141,6 @@
   color: var(--cor-destaque);
 }
 
-.exploracao {
-  background-color: color-mix(in srgb, var(--cor-superficie) 24%, transparent);
-}
-
 .exploracao__descricao {
   margin: 12px 0 0;
   color: var(--cor-texto-secundario);
